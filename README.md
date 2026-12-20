@@ -118,4 +118,4 @@ See the [backend documentation](backend/docs/) for API, WebSocket, speech, visio
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE): MIT-style terms for everyone except Anthropic, PBC.

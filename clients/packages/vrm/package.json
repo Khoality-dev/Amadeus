@@ -1,6 +1,7 @@
 {
   "name": "@amadeus/vrm",
   "version": "0.0.0",
+  "license": "SEE LICENSE IN ../../../LICENSE",
   "private": true,
   "type": "module",
   "description": "The VRM character driver: three.js lives here and nowhere else. Depends on @amadeus/models only, so the same code drives the desktop, the browser build and the page an Android WebView hosts. `@amadeus/vrm/probe` is the engine-free entry a surface asks before it imports the rest.",

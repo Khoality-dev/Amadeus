@@ -1,6 +1,7 @@
 {
   "name": "amadeus-clients",
   "version": "0.0.0",
+  "license": "SEE LICENSE IN ../LICENSE",
   "private": true,
   "description": "Workspace root for the Amadeus TypeScript clients (#128). Android is not a member.",
   "workspaces": [

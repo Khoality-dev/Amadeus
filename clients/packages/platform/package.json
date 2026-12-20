@@ -1,6 +1,7 @@
 {
   "name": "@amadeus/platform",
   "version": "0.0.0",
+  "license": "SEE LICENSE IN ../../../LICENSE",
   "private": true,
   "type": "module",
   "description": "What a host lends the renderer, behind one interface. Electron answers yes to most of it; a browser answers no.",
